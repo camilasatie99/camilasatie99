@@ -26,8 +26,9 @@ I build end-to-end web applications and automations that eliminate repetitive ma
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**AKI Delivery**](https://github.com/camilasatie99/delivery-platform) | A team-built ordering platform for local neighborhood restaurants. I built the order service and the React interfaces. | Java · Spring Boot · React · PostgreSQL · MongoDB |
-| [**Library Management System**](https://github.com/camilasatie99/sistema-biblioteca-java-sql) | Book loans, borrowing limits, and late fees built with object-oriented programming and analytical SQL. | Java · PostgreSQL |
-| [**Pequenas Ações (Small Actions)**](https://github.com/camilasatie99/pequenas-acoes) | Screen-free missions for kids, verified by an adult, with rewards donated by the community. REST API with a database, sign-in and tests. UNINTER university extension project. | Python · Flask · SQLite · JWT · JavaScript · Docker · pytest |
+| [**Library Management System**](https://github.com/camilasatie99/sistema-biblioteca-java-sql) | Loan rules in Java 21, a PostgreSQL database with analytical SQL and a Python notebook that analyzes two years of loans and estimates late-return risk. | Java · PostgreSQL · Python · pandas |
+| [**Pequenas Ações (Small Actions)**](https://github.com/camilasatie99/pequenas-acoes) | Screen-free missions for kids, verified by an adult, with rewards donated by the community. Flask REST API and an AI assistant with tool calling. UNINTER university extension project. | Python · Flask · LLM · SQLite · Docker · pytest |
+
 ### Daily Tools
 
 `Java` `Spring Boot` `React` `TypeScript` `Node.js` `Python` `PostgreSQL` `MongoDB` `Docker` `AWS` `Git` `GitHub Actions` `JUnit` `Vitest` `RPA` `Datadog` `Dynatrace`
