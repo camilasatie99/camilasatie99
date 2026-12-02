@@ -19,7 +19,6 @@
 
 I build end-to-end web applications and automations that eliminate repetitive manual work. With a degree in Systems Analysis and Development, I've worked at Compass UOL, Movida, and Cielo, where I investigated payment system incidents on AWS. Because of that background, I build software with testing, logging, and observability in mind from day one.
 
-*Construo aplicações web de ponta a ponta e automações que tiram trabalho manual do caminho. Português nativo e inglês intermediário, aberta a oportunidades remotas.*
 
 ### Featured Projects
 
